@@ -1,0 +1,15 @@
+# GHDL output
+build/
+*.o
+*.exe
+*.cf
+
+# Waveforms
+*.ghw
+*.vcd
+
+# Vivado output
+vivado/
+.Xil/
+*.jou
+*.log
